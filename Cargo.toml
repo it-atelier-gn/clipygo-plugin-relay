@@ -1,6 +1,6 @@
 [package]
 name = "clipygo-plugin-relay"
-version = "0.3.7"
+version = "0.3.8"
 edition = "2021"
 description = "Encrypted clipboard relay plugin for clipygo"
 authors = ["Georg Nelles"]
